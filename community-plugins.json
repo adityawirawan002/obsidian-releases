@@ -81947,5 +81947,12 @@
     "author": "Alessandro Alberto Trani",
     "description": "Number academic figures, equations, tables and sections in Pandoc Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aatrani/pandoc-crossref-renderer"
+  },
+  {
+    "id": "moni-market-radar",
+    "name": "Moni Market Radar",
+    "author": "adityawirawan002",
+    "description": "Live Polymarket whale signals, UMA Oracle disputes, CrossArb Poly vs Kalshi spreads, 7-venue perp funding arbs, and Pendle x Morpho yields in Markdown notes",
+    "repo": "adityawirawan002/obsidian-moni-market-radar"
   }
 ]
